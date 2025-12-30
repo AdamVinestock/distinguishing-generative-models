@@ -2,3 +2,5 @@ env/
 analysis_detectors.ipynb
 .DS_Store
 __pycache__/
+images/
+paper_assets/
