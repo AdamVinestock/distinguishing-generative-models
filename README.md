@@ -19,7 +19,7 @@ Detection performance is analyzed using ROC AUC, normalized log-loss separation,
 - `analysis/` — analysis and figure-generation notebooks
 - `Responses/` — sentence-level detector outputs
 - `src/` — source, generated, and cleaned datasets
-- `isit2026/` — ISIT 2026 paper, presentation source, and referenced figures
+- `isit2026/` — ISIT 2026 paper, conference slides, and figures
 - `DetectLM.py` — sentence-level detection and hypothesis-testing logic
 - `PerplexityEvaluator.py` — language-model log-perplexity evaluation
 - `PrepareSentenceContext.py` — sentence parsing and context construction
