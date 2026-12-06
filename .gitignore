@@ -1,9 +1,9 @@
 env/
-analysis_detectors.ipynb
+.venv/
 .DS_Store
 __pycache__/
+.ipynb_checkpoints/
 images/
-paper_assets/
 
 # LaTeX build intermediates
 *.aux
@@ -17,8 +17,4 @@ paper_assets/
 *.snm
 *.toc
 *.xdv
-
-jmlr/
-
-isit2026/notes.md
-isit2026/figures/_local/
+*.synctex.gz

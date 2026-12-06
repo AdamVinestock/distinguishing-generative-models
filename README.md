@@ -1,4 +1,4 @@
-# NLP Authorship Attribution
+# Distinguishing Generative Models via Log-Loss
 
 Research code and experimental results for evaluating log-likelihood-based authorship detection with language models.
 
@@ -59,12 +59,34 @@ The main figure-generation notebooks are:
 
 Additional notebooks contain exploratory analysis, response-distribution comparisons, variance checks, and post-processing.
 
+## Reproducing the figures
+
+The figure notebooks read only the detector outputs in `Responses/`, so they run without a GPU. They use Python 3.13 and the pinned packages in `requirements-analysis.txt`:
+
+```bash
+python3.13 -m venv env
+env/bin/pip install -r requirements-analysis.txt
+env/bin/python -m ipykernel install --user --name nlp-authorship --display-name "Python 3.13 (NLP-Authorship)"
+```
+
+Then open a notebook in `analysis/`, select that kernel and run all cells. Figures are written next to the notebook or to the paths set in each saving cell.
+
+`requirements.txt` is the environment used to generate the texts and compute the detector outputs (PyTorch and Hugging Face Transformers; a GPU is needed for the larger models).
+
 ## Detector outputs
 
 Files under `Responses/` contain sentence-level log-perplexity measurements. Their names encode:
+
+```
 <domain>_<source>_<context-policy>_<detector-model>.csv
+```
+
 Each output generally includes the sentence identifier, sentence length, detector response, and context length.
 
 ## Paper and presentation
 
-The ISIT 2026 paper and presentation materials are available under isit2026/.
+A. Vinestock and A. Kipnis, "Optimal Log-Likelihood Tests for Distinguishing Generative Models under Relative Entropy Constraints," in *Proc. IEEE International Symposium on Information Theory (ISIT)*, Guangzhou, China, 2026.
+
+The paper and the conference slides are under `isit2026/`.
+
+© 2026 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works.
