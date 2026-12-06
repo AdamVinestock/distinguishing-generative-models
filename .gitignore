@@ -4,6 +4,7 @@ env/
 __pycache__/
 .ipynb_checkpoints/
 images/
+jmlr/
 
 # LaTeX build intermediates
 *.aux

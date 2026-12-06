@@ -69,7 +69,7 @@ env/bin/pip install -r requirements-analysis.txt
 env/bin/python -m ipykernel install --user --name nlp-authorship --display-name "Python 3.13 (NLP-Authorship)"
 ```
 
-Then open a notebook in `analysis/`, select that kernel and run all cells. Figures are written next to the notebook or to the paths set in each saving cell.
+Then open a notebook in `analysis/`, select that kernel and run all cells. Figures are written to the paths set in each saving cell; some write outside `analysis/`, so create the output folders first (`mkdir -p images jmlr/figs`).
 
 `requirements.txt` is the environment used to generate the texts and compute the detector outputs (PyTorch and Hugging Face Transformers; a GPU is needed for the larger models).
 
